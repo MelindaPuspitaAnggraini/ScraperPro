@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'dashboard' => 'Panel Utama',
+    'history' => 'Riwayat',
+    'empty_history' => 'Belum ada riwayat.',
+    'url_target' => 'URL Target',
+    'depth' => 'Kedalaman',
+    'start_scraping' => 'Mulai Scraping Sekarang',
+    'results' => 'Hasil Scraping',
+    'rows_found' => 'baris ditemukan',
+    'processing' => 'Memproses Data...',
+    'my_profile' => 'Profil Saya',
+    'settings' => 'Pengaturan Scraper',
+    'export' => 'Ekspor Riwayat',
+    'sign_out' => 'Keluar',
+    'back_to_dashboard' => 'Kembali ke Dashboard',
+    'edit_profile' => 'Edit Profil',
+    'name' => 'Nama Lengkap',
+    'language' => 'Bahasa Aplikasi',
+    'save_changes' => 'Simpan Perubahan',
+    'success_profile' => 'Profil berhasil diperbarui.',
+    'welcome_instruction' => 'Silakan mulai scraping atau pilih dari riwayat.',
+    'processing_sub' => 'Ini mungkin memakan waktu beberapa detik',
+];

@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'dashboard' => 'Dashboard',
+    'history' => 'History',
+    'empty_history' => 'No history yet.',
+    'url_target' => 'URL Target',
+    'depth' => 'Depth',
+    'start_scraping' => 'Start Scraping Now',
+    'results' => 'Scraping Results',
+    'rows_found' => 'rows found',
+    'processing' => 'Processing Data...',
+    'my_profile' => 'My Profile',
+    'settings' => 'Scraper Settings',
+    'export' => 'Export History',
+    'sign_out' => 'Sign Out',
+    'back_to_dashboard' => 'Back to Dashboard',
+    'edit_profile' => 'Edit Profile',
+    'name' => 'Full Name',
+    'language' => 'Application Language',
+    'save_changes' => 'Save Changes',
+    'success_profile' => 'Profile updated successfully.',
+    'welcome_instruction' => 'Please start scraping or select from history.',
+    'processing_sub' => 'This may take a few seconds',
+];
